@@ -1,0 +1,20 @@
+{
+  "id": "luxtram-2d",
+  "name": "Luxtram T1 – Luxembourg",
+  "short_name": "Luxtram T1",
+  "description": "Drive the T1 tram through Luxembourg: a relaxed city tour or a simulator where you do everything yourself. In English, Russian, French, German, Portuguese and Luxembourgish.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./LuxTram.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#dcebf6",
+  "theme_color": "#a9d3f2",
+  "categories": ["games", "travel", "education"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
