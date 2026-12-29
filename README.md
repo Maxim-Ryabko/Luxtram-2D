@@ -5,7 +5,11 @@ Relaxed city tour or simulator. English, Russian, French, German, Portuguese and
 
 ## Play
 
-[Download the ZIP](https://github.com/Maxim-Ryabko/Luxtram-2D/archive/refs/heads/main.zip), unpack it and open `LuxTram.html` in a browser.
+[Play in the browser](https://maxim-ryabko.github.io/Luxtram-2D/)
+
+To keep it as an app: in Safari on a Mac choose File → Add to Dock.
+
+Or [download the ZIP](https://github.com/Maxim-Ryabko/Luxtram-2D/archive/refs/heads/main.zip), unpack it and open `LuxTram.html` in a browser.
 Keep `manifest.json` and the `icons` folder next to it. The game is made for a computer; there is no phone version yet.
 
 ## Rights
