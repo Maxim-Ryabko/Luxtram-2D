@@ -14,7 +14,7 @@ Keep `manifest.json` and the `icons` folder next to it. The game is made for a c
 
 ## Rights
 
-© 2026 Maxim-Ryabko. All rights reserved. This is not an open-source licence:
+© 2026 Maxim Ryabko. All rights reserved. This is not an open-source licence:
 please ask before copying, changing or republishing the game.
 
 This is an unofficial fan project. It is not made, approved or endorsed by Luxtram.
